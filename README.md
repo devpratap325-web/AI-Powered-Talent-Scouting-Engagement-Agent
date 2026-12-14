@@ -264,7 +264,10 @@ Link: https://www.loom.com/share/6a8bf9df276444a2825e44542e0afa49
 
 ## Author
 
-**Vivek Pratap Singh**
+**Dev Pratap Singh**
+AI/ML Engineer
+
+**Ojas Pratap**
 AI/ML Engineer
 
 ---
